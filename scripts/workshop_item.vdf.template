@@ -1,0 +1,26 @@
+"workshopitem"
+{
+    // Example only: scripts\publish-workshop.ps1 generates the real file.
+    // appid of Probably Stolen on Steam.
+    "appid"           "4348910"
+
+    // "0" creates a new Workshop item. Reuse the id printed by steamcmd to update it.
+    "publishedfileid" "0"
+
+    // The folder whose contents become the Workshop item (manifest.xml at its root).
+    "contentfolder"   "<repo>\dist\DoubleClickEquip"
+
+    // 512x512 PNG shown on the Workshop page and in the in-game mod list.
+    "previewfile"     "<repo>\Content\preview.png"
+
+    // 0 public, 1 friends, 2 private, 3 unlisted.
+    "visibility"      "0"
+
+    "title"           "双击装备 / Double-Click to Equip"
+
+    // Page text, Chinese first. Composed from Content\Workshop\*.txt by the build.
+    "description"     "<contents of Content\WorkshopDescription.txt>"
+
+    // Shown in the Workshop change notes for this update.
+    "changenote"      ""
+}

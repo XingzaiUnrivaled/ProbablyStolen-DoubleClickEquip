@@ -1,0 +1,13 @@
+[b]Double-click to equip[/b]
+
+A left double-click on an item now runs the right-click [b]Equip[/b] action instead of Use/Activate. The menu is untouched and containers still open on double-click.
+
+[list]
+[*] Safe fallback: items that cannot be equipped keep their vanilla action, clicks are never swallowed.
+[*] Settings: turn off “Double-click equips” for vanilla behaviour, or “Containers still open” to equip those too.
+[*] Subscribe and enable it in game, or drop the folder into Mods.
+[*] Game 0.46D / 0.46, no extra capabilities.
+[/list]
+
+[b]1.1.1[/b] Settings are bilingual (Chinese + English at once).
+[b]1.1.0[/b] Multi-language description.

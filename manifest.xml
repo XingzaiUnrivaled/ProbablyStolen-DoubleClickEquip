@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod>
+  <ID>probablystolen.doubleclickequip</ID>
+  <Name>双击装备 / Double-Click to Equip</Name>
+  <Author>XingZai</Author>
+  <ModVersion>1.1.1</ModVersion>
+  <Description>
+【中文】在物品上双击左键直接进入原版的「装备」流程，代替原来的「使用／激活」。右键菜单不受影响，箱子等容器仍保持双击打开；两项都能在模组设置里单独关闭。
+【English】Left double-click equips an item instead of using it. The right-click menu is untouched and containers still open on double-click. Both switches live in the mod settings.
+  </Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+    <Version>0.46</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>DoubleClickEquip.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Mod>

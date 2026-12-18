@@ -1,0 +1,21 @@
+# build / packaging output
+dist/
+build/
+*.zip
+
+# local scratch
+analysis/
+.dotnet-home/
+.nuget/
+
+# local modding tools (not part of the repository)
+tools/steamcmd/
+tools/dumps/
+
+# composed from Content/Workshop/*.txt by build.ps1
+Content/WorkshopDescription.txt
+
+# .NET
+**/bin/
+**/obj/
+*.user
